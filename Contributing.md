@@ -4,9 +4,9 @@ So you want to contribute to MMP, you ~~poor poor sucker~~ awesome person you!
 
 ## Development Environment 
 
-1. Install [Vagrant](http://vagrantup.com).
+1. Install [Vagrant](http://vagrantup.com) and [VirtualBox](https://www.virtualbox.org/).
 2. Clone MMP: `git clone git@github.com:vhs/membership-manager-pro.git`
-3. Run vagrant with `vagrant up` and get a coffee. This can take a while.
+3. Run vagrant with `vagrant up` while VirtualBox is running and get a coffee. This can take a while.
 4. Enter the VM with `vagrant ssh`.
 5. Switch to the `/vagrant/tools` folder and run `php migrate.php`.
 6. If everything went as planned, you can access your local dev site here: http://192.168.38.10
