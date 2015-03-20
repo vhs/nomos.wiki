@@ -2,20 +2,9 @@
 
 
 ## Installation
-1. Currently MMP requires NGINX, Mysql, and PHP5.6.
-
-The easiest way to get those is to download this:
-
-https://bitnami.com/stack/nginx
-
-
-2. Clone the repo into the root directory
-
-3. Copy conf/config.ini.php.template into conf/config.ini.php and edit the file with appropriate passwords and variables
-
-4. cd into tools/ and follow the directions of the readme to setup the database
-
-5. You're done! Default account is vhs/password.
+1. Go [here](https://github.com/vhs/membership-manager-pro/wiki/Contributing)
+2. Follow the instructions
+3. You're done! Default account is vhs/password.
 
 
 
