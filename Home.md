@@ -1,7 +1,14 @@
 ### Onboarding
 
 
-## Installation
+## Requirements
+
+MMP requires PHP5.6, NGINX, and MySQL.
+
+
+Many language structures introduced in PHP5.6
+
+## Test Server Installation
 1. Go [here](https://github.com/vhs/membership-manager-pro/wiki/Contributing)
 2. Follow the instructions
 3. You're done! Default account is vhs/password.
