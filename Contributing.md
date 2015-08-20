@@ -4,12 +4,52 @@ So you want to contribute to MMP, you ~~poor poor sucker~~ awesome person you!
 
 ## Development Environment 
 
-1. Install [Vagrant](http://vagrantup.com) and [VirtualBox](https://www.virtualbox.org/).
-2. Clone MMP: `git clone git@github.com:vhs/membership-manager-pro.git`
-3. Run vagrant with `vagrant up` while VirtualBox is running and get a coffee. This can take a while.
-4. Enter the VM with `vagrant ssh`.
-5. Switch to the `/vagrant/tools` folder and run `php migrate.php`.
-6. If everything went as planned, you can access your local dev site here: http://192.168.38.10
+Note: Git must be installed.
+
+
+##### In Linux:
+
+
+1. Install Virtualbox
+
+> sudo apt-get install virtualbox
+
+2. Install Vagrant. On some Linux distros, Apt has older versions that cause problems.
+
+For x64:
+> wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.deb
+
+> sudo dpkg -i vagrant_1.7.4_x86_64.deb
+
+For x86:
+> wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_i686.deb
+
+> sudo dpkg -i vagrant_1.7.4_i686.deb
+
+
+
+###### In Mac or Windows:
+
+Install Virtualbox and then Vagrant from their websites:
+
+1. https://www.virtualbox.org/wiki/Downloads
+
+2. https://www.vagrantup.com/downloads.html
+
+3. Follow vendor directions for installation. Don't set up a VM just yet.
+
+
+#### Setup
+
+1. In the terminal or gitshell:
+
+> git clone git@github.com:vhs/membership-manager-pro.git
+
+> cd membership-manager-pro
+
+> vagrant up --provision
+
+2. Vagrant will now download and configure Virtualbox image (~1GB)
 
 ## Making changes
 
@@ -44,7 +84,7 @@ Start by pushing your branch to github as described above:
 
     git push --set-upstream origin my_awesome_branch
     
-Then from github you will see your new branch with a button to create a new pull request. If you are not comfortable with the change have someone review the pull request for you. If you are comfortable with the change go ahead and merge it to master.
+Then from github you will see your new branch with a button to create a new pull request. Hve someone review the pull request for you.
 
 ### From the command line
 
