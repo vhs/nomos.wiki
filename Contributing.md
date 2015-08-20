@@ -12,25 +12,28 @@ Note: Git must be installed.
 
 1. Install Virtualbox
 
-> sudo apt-get install virtualbox
+    sudo apt-get install virtualbox
 
-2. Install Vagrant. On some Linux distros, Apt has older versions that cause problems.
+
+2. Install Vagrant. On some Linux distros, Apt has older versions of Vagrant that can cause problems, so:
 
 For x64:
-> wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.deb
 
-> sudo dpkg -i vagrant_1.7.4_x86_64.deb
+    wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.deb
+    sudo dpkg -i vagrant_1.7.4_x86_64.deb
+
 
 For x86:
-> wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_i686.deb
 
-> sudo dpkg -i vagrant_1.7.4_i686.deb
+    wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_i686.deb
+    sudo dpkg -i vagrant_1.7.4_i686.deb
 
 
 
-###### In Mac or Windows:
 
-Install Virtualbox and then Vagrant from their websites:
+##### In Mac or Windows:
+
+Install Virtualbox and then Vagrant (in that order) from their websites:
 
 1. https://www.virtualbox.org/wiki/Downloads
 
@@ -41,15 +44,13 @@ Install Virtualbox and then Vagrant from their websites:
 
 #### Setup
 
-1. In the terminal or gitshell:
+1. In the terminal or gitshell:  
 
-> git clone git@github.com:vhs/membership-manager-pro.git
+    git clone git@github.com:vhs/membership-manager-pro.git
+    cd membership-manager-pro
+    vagrant up --provision
 
-> cd membership-manager-pro
-
-> vagrant up --provision
-
-2. Vagrant will now download and configure Virtualbox image (~1GB)
+2. Vagrant will now download and configure Virtualbox image (~1GB) so grab a coffee and/or beer.
 
 ## Making changes
 
@@ -59,7 +60,7 @@ Start by fetching the latest copy of master then create a branch. How you branch
 
 You don't have to push your branch to github but if you would like your work to be saved on github then push your branch there:
 
-    git push --set-upstream origin my_awesome_branch
+        git push --set-upstream origin my_awesome_branch
     
 This command will push your changes but also set your local branch upstream to github (origin) using the branch name my_awesome_branch. --set-upstream is a one time command, future changes you can use "git push" like you normally would.
 
