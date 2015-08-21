@@ -77,6 +77,7 @@ E.g.
     }
 
 ### app registration:
- In a static context initialize the monitor
+
+    // In a static context initialize the monitor
     \app\monitors\UserMonitor::getInstance()->Init($serverLog);
 
