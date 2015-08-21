@@ -10,7 +10,7 @@ Contracts in Nomos provide a mechanism for us to make functionality discoverable
 
 Contracts are the piece that describe the functionality and represent the commitment we have made to support it. Contracts (and Endpoints for that matter) are post-fixed with a version number that allow us to evolve our service implementation and overall functionality without having to break or abandon legacy or hard to update clients. More about versioning below.
 
-Contracts also enable the functionality to be discoverable in that the Endpoints or other code can iterate programmatically functionality that we have in our system in order to make decisions or express features. One such feature is how our permission system works on contracts. Defining permissions in doc comments dictates which permissions are required to access said methods.
+Contracts also enable the functionality to be discoverable in that the Endpoints or other code can iterate programmatically, functionality that we have in our system in order to make decisions or express features. One such feature is how our permission system works on contracts. Defining permissions in doc comments dictates which permissions are required to access said methods.
 
 ### Permissions
 
@@ -57,3 +57,4 @@ Now that we have an Endpoint registration, service methods that the contract imp
 Our JSON Endpoints support both GET and POST and translating natural HTTP key=value parameters. Alternatively you can provide parameters as JSON formatted data to a json parameter. E.g. /services/web/EndpointClassName.svc/Method?json={"all":"values"}
 
 
+//todo wip @laftho
