@@ -66,6 +66,17 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 3. If you need to log into the Vagrant VM at any point, use `vagrant ssh` for Linux. See [here](https://github.com/vhs/membership-manager-pro/wiki/Vagrant-SSH-on-Windows) for Windows instructions.
 
+#### Learn
+
+Read about the overall structure of Nomos [here](https://github.com/vhs/membership-manager-pro/wiki/Structure).
+
+Contracts, Services, and Endpoints [here](https://github.com/vhs/membership-manager-pro/wiki/Contracts,-Services-&-Endpoints).
+
+Monitors and domain hooks [here](https://github.com/vhs/membership-manager-pro/wiki/Monitors-&-Domain-Hooks).
+
+
+
+
 #### Making changes (Git in 30 seconds)
 
 Start by fetching the latest copy of master then create a branch for the feature or bugfix you are working on. If you have a few small bug fixes you can lump them together in one branch.
