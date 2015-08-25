@@ -1,5 +1,7 @@
 See https://github.com/Varying-Vagrant-Vagrants/VVV/wiki/Connect-to-Your-Vagrant-Virtual-Machine-with-PuTTY
 
+#### In Summary
+
 The `vagrant ssh` command requires a local install of some sort of terminal ssh command or the easier route is to use Putty.
 
 Install the [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) suite. You need putty.exe, pageant.exe and puttygen.exe.
