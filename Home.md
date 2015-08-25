@@ -5,7 +5,8 @@
 
 Nomos requires PHP6, NGINX, and MySQL.
 
-For development, we have a system that uses Vagrant to automatically generate a self-contained development environment.
+For development, we use Vagrant to automatically generate a self-contained development environment.
+Read the "Contributing" page before starting to install stuff!
 
 
 ## Test Server Installation
