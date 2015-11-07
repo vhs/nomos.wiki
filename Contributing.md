@@ -122,6 +122,8 @@ First, before you merge in to master please test your code. Master should always
 
 ToDo: Set up a test instance at VHS
 
+ `../vendor/phpunit/phpunit/phpunit --bootstrap autoload.php WhereTests`
+
 Better yet, write a test case for your work before you write your code! Nothing attracts people of the opposite sex (or same sex) like a well written test case.
 
 #### Deployment
