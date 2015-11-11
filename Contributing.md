@@ -58,7 +58,7 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 2. Vagrant will now download and configure Virtualbox image (~1GB) so grab a coffee and/or beer.
 
-3. Seriously, be patient. This takes a long time, initially.
+3. Seriously, be patient. This takes a long time, initially. This will include some "timeout" messages, but that is just the VM booting up.
 
 
 #### Explore
