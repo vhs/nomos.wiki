@@ -52,9 +52,9 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 1. In the terminal or gitshell:  
 
-    git clone git@github.com:vhs/nomos.git
-    cd nomos
-    vagrant up --provision
+        git clone git@github.com:vhs/nomos.git
+        cd nomos
+        vagrant up --provision
 
 2. Vagrant will now download and configure Virtualbox image (~1GB) so grab a coffee and/or beer.
 
