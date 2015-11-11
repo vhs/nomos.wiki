@@ -52,8 +52,8 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 1. In the terminal or gitshell:  
 
-    git clone git@github.com:vhs/membership-manager-pro.git
-    cd membership-manager-pro
+    git clone git@github.com:vhs/nomos.git
+    cd nomos
     vagrant up --provision
 
 2. Vagrant will now download and configure Virtualbox image (~1GB) so grab a coffee and/or beer.
@@ -67,15 +67,15 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 2. Default credentials for the web interface are **vhs** / **password**
 
-3. If you need to log into the Vagrant VM at any point, use `vagrant ssh` for Linux. See [here](https://github.com/vhs/membership-manager-pro/wiki/Vagrant-SSH-on-Windows) for Windows instructions.
+3. If you need to log into the Vagrant VM at any point, use `vagrant ssh` for Linux. See [here](https://github.com/vhs/nomos/wiki/Vagrant-SSH-on-Windows) for Windows instructions.
 
 #### Learn
 
-Read about the overall structure of Nomos [here](https://github.com/vhs/membership-manager-pro/wiki/Structure).
+Read about the overall structure of Nomos [here](https://github.com/vhs/nomos/wiki/Structure).
 
-Contracts, Services, and Endpoints [here](https://github.com/vhs/membership-manager-pro/wiki/Contracts,-Services-&-Endpoints).
+Contracts, Services, and Endpoints [here](https://github.com/vhs/nomos/wiki/Contracts,-Services-&-Endpoints).
 
-Monitors and domain hooks [here](https://github.com/vhs/membership-manager-pro/wiki/Monitors-&-Domain-Hooks).
+Monitors and domain hooks [here](https://github.com/vhs/nomos/wiki/Monitors-&-Domain-Hooks).
 
 
 
