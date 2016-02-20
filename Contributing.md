@@ -17,18 +17,18 @@ Follow the GitHub tutorials for getting on board with revision control and setti
     sudo apt-get install virtualbox
 
 
-2. Install Vagrant. On some Linux distros, Apt has older versions of Vagrant that can cause problems, so:
+2. Install [Vagrant](https://www.vagrantup.com/downloads.html). On some Linux distros, Apt has older versions of Vagrant that can cause problems, so:
 
 For x64:
 
-    wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_x86_64.deb
-    sudo dpkg -i vagrant_1.7.4_x86_64.deb
+    wget https://releases.hashicorp.com/vagrant/1.8.1/vagrant_1.8.1_x86_64.deb
+    sudo dpkg -i vagrant_1.8.1_x86_64.deb
 
 
 For x86:
 
-    wget https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.4_i686.deb
-    sudo dpkg -i vagrant_1.7.4_i686.deb
+    wget https://releases.hashicorp.com/vagrant/1.8.1/vagrant_1.8.1_i686.deb
+    sudo dpkg -i vagrant_1.8.1_i686.deb
 
 4. Proceed to "setup" section below.
 
@@ -52,7 +52,7 @@ Install Virtualbox and then Vagrant (in that order) from their websites:
 
 1. In the terminal or gitshell:  
 
-        git clone git@github.com:vhs/nomos.git
+        git clone https://github.com/vhs/nomos.git
         cd nomos
         vagrant up --provision
 
