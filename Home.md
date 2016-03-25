@@ -15,7 +15,16 @@ Read the "Contributing" page before starting to install stuff!
 3. You're done! Please tell us if you have any issues so we can improve the docs
 
 
-
 ## Production Server Provisioning
 
 Stay tuned! We haven't done this from scratch yet.
+
+
+## Production Deployments for VHS
+
+SSH to Krampus with public key auth as your user.
+
+    $ sudo su deploy
+    $ ./deploy.sh
+
+Then wait
