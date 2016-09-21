@@ -24,7 +24,6 @@ Stay tuned! We haven't done this from scratch yet.
 
 SSH to Krampus with public key auth as your user.
 
-    $ sudo su deploy
-    $ ./deploy.sh
+    $ sudo su - deploy -c './deploy.sh'
 
 Then wait
