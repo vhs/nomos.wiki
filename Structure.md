@@ -6,7 +6,9 @@
 
 `service` contracts/endpoints and domain
 
-`schema` classes represent physical data structures, domain are the logical representation of schemas
+`schema` classes represent physical data structures
+
+`domain` classes that contain the logical representation of schemas ([diagram](img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_0.dot.svg))
 
 `services` are business logic connecting domain objects
 
@@ -14,7 +16,7 @@
 
 `endpoints` are the transport protocol specific implementation for services
 
-`services` are registered in a discovery container namespaced by a string key
+`services` are registered in a discovery container namespaced by a string key ([diagram](img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_19.dot.svg))
 
 `/vhs/database` - abstraction of physical database implementations
 
