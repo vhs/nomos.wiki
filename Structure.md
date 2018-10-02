@@ -8,7 +8,7 @@
 
 `schema` classes represent physical data structures
 
-`domain` classes that contain the logical representation of schemas ([diagram](img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_0.dot.svg?sanitize=true))
+`domain` classes that contain the logical representation of schemas ([diagram](https://raw.githubusercontent.com/wiki/vhs/nomos/img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_0.dot.svg?sanitize=true))
 
 `services` are business logic connecting domain objects
 
@@ -16,7 +16,7 @@
 
 `endpoints` are the transport protocol specific implementation for services
 
-`services` are registered in a discovery container namespaced by a string key ([diagram](img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_19.dot.svg?sanitize=true))
+`services` are registered in a discovery container namespaced by a string key ([diagram](https://raw.githubusercontent.com/wiki/vhs/nomos/img/b6f5bdb7803ad9aadb124e189cca96cae50543c2_component_19.dot.svg?sanitize=true))
 
 `/vhs/database` - abstraction of physical database implementations
 
