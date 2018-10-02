@@ -3,7 +3,7 @@
 
 ## Requirements
 
-Nomos requires PHP6, NGINX, and MySQL.
+Nomos requires PHP7.0, NGINX, and MySQL.
 
 For development, we use Vagrant to automatically generate a self-contained development environment.
 Read the "Contributing" page before starting to install stuff!
