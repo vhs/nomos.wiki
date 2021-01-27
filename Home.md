@@ -22,7 +22,7 @@ Stay tuned! We haven't done this from scratch yet.
 
 ## Production Deployments for VHS
 
-SSH to Krampus with public key auth as your user.
+SSH to Freya with public key auth as your user.
 
     $ sudo su - deploy -c './deploy.sh'
 
