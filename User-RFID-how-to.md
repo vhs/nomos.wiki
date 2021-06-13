@@ -1,3 +1,53 @@
+Bash script:
+`nomos-create-rfid.sh`
+```
+#!/bin/bash
+
+NOMOS_BASE_URL="https://membership.vanhack.ca"
+SERVICES="${NOMOS_BASE_URL}/services/web"
+
+read -p "Nomos Username: " USERNAME
+
+echo "Logging in as ${USERNAME}..."
+COOKIE_JAR="${USERNAME}.cookies"
+
+USER_ID=$(curl -u ${USERNAME} --basic -b ${COOKIE_JAR} -c ${COOKIE_JAR} "${SERVICES}/AuthService1.svc/CurrentUser" | jq -r '.id')
+
+echo "User id ${USER_ID}"
+
+read -p "RFID Key:" RFID
+read -p "RFID Key Description [optional]: " DESCRIPTION
+
+echo "Generating key..."
+
+KEY=$(curl -b ${COOKIE_JAR} "${SERVICES}/KeyService1.svc/GenerateUserKey" -H "Content-Type: application/json; charset=utf-8" -d \
+"{ \
+  \"userid\": ${USER_ID}, \
+  \"type\": \"rfid\", \
+  \"value\": \"${RFID}\", \
+  \"notes\": \"${DESCRIPTION}\" \
+}")
+
+echo "$KEY"
+
+KEY_ID=$(echo "$KEY" | jq -r '.id')
+
+echo "Key ID ${KEY_ID}"
+
+echo "Adding privileges to key..."
+
+curl -b ${COOKIE_JAR} "${SERVICES}/KeyService1.svc/PutKeyPrivileges" -H "Content-Type: application/json; charset=utf-8" -d \
+"{ \
+  \"keyid\": ${KEY_ID}, \
+  \"privileges\": [\"inherit\"] \
+}"
+
+curl -b ${COOKIE_JAR} "${SERVICES}/KeyService1.svc/GetKey?keyid=${KEY_ID}" | jq
+
+echo "Done!"
+```
+
+
 Add key to your user:
 ```
 POST https://membership.vanhack.ca/services/web/KeyService1.svc/GenerateUserKey
