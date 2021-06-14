@@ -1,3 +1,44 @@
+Using the nomos sdk cli:
+
+install the CLI (this will add the `nomos` command to your path)
+```
+npm install -g @vhs/nomos-sdk
+```
+
+login
+```
+nomos login [username]
+```
+
+see the current logged in user
+```
+nomos users current
+```
+
+get user full details
+```
+nomos users get [userid]
+```
+find a user
+```
+nomos users find {term}
+```
+
+create a RFID key (add --userid {id} for different user rather than current)
+```
+nomos keys generate --type rfid --key 0f:0f:0f:0f:0f:0f --notes "my special key card"
+```
+
+add privileges to the newly created key
+```
+nomos keys privileges {keyid} --privileges inherit
+```
+
+see help for more info
+```
+nomos help
+```
+----
 Bash script:
 `nomos-create-rfid.sh`
 ```
