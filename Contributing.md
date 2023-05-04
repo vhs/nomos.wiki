@@ -113,7 +113,7 @@ Start by pushing your branch to github as described above:
 
     git push --set-upstream origin my_awesome_branch
     
-Then from github you will see your new branch with a button to create a new pull request. Hve someone review the pull request for you.
+Then from github you will see your new branch with a button to create a new pull request. Have someone review the pull request for you.
 
 #### From the command line
 
@@ -127,7 +127,7 @@ ToDo: Set up a test instance at VHS
 
  `./vendor/phpunit/phpunit/phpunit `
 
-Better yet, write a test case for your work before you write your code! Nothing attracts people of the opposite sex (or same sex) like a well written test case.
+Better yet, write a test case for your work before you write your code!
 
 #### Deployment
 
